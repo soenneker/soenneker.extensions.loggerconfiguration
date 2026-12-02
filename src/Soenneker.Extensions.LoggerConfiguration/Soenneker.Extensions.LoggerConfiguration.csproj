@@ -47,8 +47,8 @@
         <PackageReference Include="Serilog.AspNetCore" Version="11.0.0" />
         <PackageReference Include="Serilog.Sinks.Async" Version="2.1.0" />
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.269" />
-        <PackageReference Include="Soenneker.Extensions.Task" Version="11.0.145" />
-        <PackageReference Include="Soenneker.Utils.Logger" Version="11.0.603" />
-        <PackageReference Include="Soenneker.Utils.LogPath" Version="11.0.210" />
+        <PackageReference Include="Soenneker.Extensions.Task" Version="11.0.146" />
+        <PackageReference Include="Soenneker.Utils.Logger" Version="11.0.604" />
+        <PackageReference Include="Soenneker.Utils.LogPath" Version="11.0.212" />
     </ItemGroup>
 </Project>
