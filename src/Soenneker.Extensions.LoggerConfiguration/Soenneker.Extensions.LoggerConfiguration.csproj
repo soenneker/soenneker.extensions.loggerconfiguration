@@ -49,6 +49,6 @@
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.272" />
         <PackageReference Include="Soenneker.Extensions.Task" Version="11.0.147" />
         <PackageReference Include="Soenneker.Utils.Logger" Version="11.0.610" />
-        <PackageReference Include="Soenneker.Utils.LogPath" Version="11.0.219" />
+        <PackageReference Include="Soenneker.Utils.LogPath" Version="11.0.220" />
     </ItemGroup>
 </Project>
