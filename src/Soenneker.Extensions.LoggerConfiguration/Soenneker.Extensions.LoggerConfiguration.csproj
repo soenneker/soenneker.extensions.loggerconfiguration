@@ -51,7 +51,7 @@
         <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.272" />
         <PackageReference Include="Soenneker.Extensions.Task" Version="11.0.149" />
-        <PackageReference Include="Soenneker.Utils.Logger" Version="11.0.612" />
+        <PackageReference Include="Soenneker.Utils.Logger" Version="11.0.614" />
         <PackageReference Include="Soenneker.Utils.LogPath" Version="11.0.228" />
     </ItemGroup>
 </Project>
