@@ -49,7 +49,7 @@
         <PackageReference Include="Serilog.Sinks.Async" Version="2.2.0" />
         <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
         <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
-        <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.278" />
+        <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.279" />
         <PackageReference Include="Soenneker.Extensions.Task" Version="11.0.150" />
         <PackageReference Include="Soenneker.Utils.Logger" Version="11.0.614" />
         <PackageReference Include="Soenneker.Utils.LogPath" Version="11.0.233" />
