@@ -8,7 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="TUnit" Version="1.95.1" />
+        <PackageReference Include="TUnit" Version="1.95.3" />
     </ItemGroup>
 
     <ItemGroup>
