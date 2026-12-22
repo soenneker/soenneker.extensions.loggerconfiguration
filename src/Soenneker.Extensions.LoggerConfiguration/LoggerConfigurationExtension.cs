@@ -87,8 +87,10 @@ public static class LoggerConfigurationExtension
 
         Console.WriteLine($"[ConfigureLoggerAsync] Using log path: {logPath}");
 
-        if (ConsoleEnabled(configuration))
-            AddConsole(loggerConfig, levelSwitch);
+        bool consoleEnabled = configuration.GetValue("Log:Console", defaultValue: false);
+
+        if (consoleEnabled)
+            loggerConfig.WriteTo.Async(a => a.Console(theme: _theme, levelSwitch: levelSwitch));
 
         loggerConfig.WriteTo.File(logPath, levelSwitch: levelSwitch, rollingInterval: RollingInterval.Day, rollOnFileSizeLimit: true);
 
@@ -103,16 +105,6 @@ public static class LoggerConfigurationExtension
     /// <returns>Sync wrapper for startup call sites that can't be async.</returns>
     public static Serilog.LoggerConfiguration ConfigureLoggerSync(this Serilog.LoggerConfiguration loggerConfig, IConfiguration configuration) => loggerConfig
         .ConfigureLogger(configuration).AwaitSync();
-
-    private static bool ConsoleEnabled(IConfiguration configuration)
-    {
-        const string key = "Log:Console";
-        string? setting = configuration[key];
-        return setting is not null && (bool.TryParse(setting, out bool enabled) ? enabled : configuration.GetValue<bool>(key));
-    }
-
-    private static void AddConsole(Serilog.LoggerConfiguration loggerConfig, LoggingLevelSwitch levelSwitch) =>
-        loggerConfig.WriteTo.Async(a => a.Console(theme: _theme, levelSwitch: levelSwitch));
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     private static ValueTask<string> GetOrCreateLogPath()
